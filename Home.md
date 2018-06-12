@@ -10,4 +10,4 @@
 + [[d3-wiz]]
 + [[Paperboy]]
 + [[Gene Machine]]
-+ [[TiSM--(This-is-Serious-Mum)-or--Targeted-Somantic-Mutation]]
++ [TISM Targeted Somatic Mutation][https://github.com/HealthHackAu2013/wiki/wiki/TiSM--(This-is-Serious-Mum)-or--Targeted-Somatic-Mutation]
