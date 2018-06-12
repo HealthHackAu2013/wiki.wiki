@@ -110,7 +110,7 @@ Links
 -----
 + App @ http://healthhack.herokuapp.com/
 + Git @ https://github.com/rkstedman/healthhack
-+ Wiki ... you're here! (https://github.com/healthhack-melb/wiki/wiki/GeKnow)
++ Wiki ... you're here! (https://github.com/HealthHackAu2013/wiki/wiki/GeKnow)
 
 Tech stack
 ------
