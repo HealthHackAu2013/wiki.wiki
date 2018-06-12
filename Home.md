@@ -6,8 +6,16 @@
 3. Customise!
 
 + [[Sample Team Page]]
-* [[GeKnow]]
++ [[GeKnow]]
 + [[d3-wiz]]
++ [[EPI View]]
 + [[Paperboy]]
++ [[Team Brisk]]
++ [[Team jen]]
 + [[Gene Machine]]
 + [TISM Targeted Somatic Mutation](https://github.com/HealthHackAu2013/wiki/wiki/TiSM--(This-is-Serious-Mum)-or--Targeted-Somatic-Mutation)
+
+
+
+
+
